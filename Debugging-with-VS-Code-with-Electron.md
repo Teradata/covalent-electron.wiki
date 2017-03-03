@@ -46,16 +46,16 @@
 
 14) Run `npm run live-reload`
 
-14) Once Electron is fully up, Click Play button
+15) Once Electron is fully up, Click Play button
 
 ![screen shot 2017-03-03 at 1 28 36 pm](https://cloud.githubusercontent.com/assets/10502797/23569699/8b95de52-0015-11e7-930a-41a1d6c3e7af.png)
 
-15) Set a breakpoint in a ts file by clicking on left of line number
+16) Set a breakpoint in a ts file by clicking on left of line number
 
 ![screen shot 2017-03-03 at 1 30 56 pm](https://cloud.githubusercontent.com/assets/10502797/23569733/bb475cf2-0015-11e7-9206-e0f8ad6e31e3.png)
 
-16) Go to place where that line is executed in Electron App
+17) Go to place where that line is executed in Electron App
 
-17) See it hit the breakpoint and use controls to step through file
+18) See it hit the breakpoint and use controls to step through file
 
 ![screen shot 2017-03-03 at 1 33 27 pm](https://cloud.githubusercontent.com/assets/10502797/23569792/099d68c4-0016-11e7-8e03-cb9d2450a3b2.png)
